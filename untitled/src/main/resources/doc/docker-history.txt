@@ -1,0 +1,5 @@
+docker history hello-world
+
+IMAGE          CREATED      CREATED BY                SIZE      COMMENT
+452a468a4bf9   7 days ago   CMD ["/hello"]            0B        buildkit.dockerfile.v0
+<missing>      7 days ago   COPY hello / # buildkit   16.4kB    buildkit.dockerfile.v0

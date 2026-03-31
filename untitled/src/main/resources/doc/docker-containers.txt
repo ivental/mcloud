@@ -1,0 +1,10 @@
+docker ps -a
+
+CONTAINER ID   IMAGE         COMMAND                  CREATED          STATUS                      PORTS     NAMES
+6404594ad184   hello-world   "/hello"                 2 minutes ago    Exited (0) 2 minutes ago              awesome_darwin
+eeb135d541ce   hello-world   "/hello"                 23 minutes ago   Exited (0) 23 minutes ago             strange_wu
+31848134d7f4   busybox       "echo 'Hello from Bu…"   35 minutes ago   Exited (0) 35 minutes ago             happy_brahmagupta
+688276cbe600   ubuntu        "echo 'Hello from Ub…"   35 minutes ago   Exited (0) 35 minutes ago             angry_davinci
+3e61d5036675   alpine        "echo 'Hello from Al…"   36 minutes ago   Exited (0) 36 minutes ago             silly_raman
+b78d889808d6   alpine        "echo 'Hello from Al…"   36 minutes ago   Exited (0) 36 minutes ago             zealous_perlman
+c098f48bfe45   hello-world   "/hello"                 43 minutes ago   Exited (0) 43 minutes ago             silly_hypatia

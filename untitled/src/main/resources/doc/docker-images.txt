@@ -1,0 +1,7 @@
+ docker images
+                                                            i Info →   U  In Use
+IMAGE                ID             DISK USAGE   CONTENT SIZE   EXTRA
+alpine:latest        25109184c71b       13.1MB         3.95MB    U
+busybox:latest       1487d0af5f52       6.77MB         2.22MB    U
+hello-world:latest   452a468a4bf9       25.9kB         9.49kB    U
+ubuntu:latest        186072bba1b2        119MB         31.7MB    U
